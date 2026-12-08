@@ -8,3 +8,6 @@ which must sit at the root of the developer website given in the Play Store list
 - Hero picture: `node tools/site-hero.cjs` with the dev server running (writes `assets/img/hero-*.png`; pick one).
 - Screenshots: from `release/play-listing/` (tools/store-listing.cjs), resized to WebP.
 - Keep `privacy.html` in step with `docs/privacy-policy.md`.
+- `gelecek-pozisyonum/`: page and privacy policy (Turkish / English) for the Android app Gelecek Pozisyonum.
+  Keep `gelecek-pozisyonum/privacy.html` in step with `docs/privacy-policy.html` in that app's repository.
+  Its AdMob line in `app-ads.txt` is the same publisher ID, so `app-ads.txt` covers it already.

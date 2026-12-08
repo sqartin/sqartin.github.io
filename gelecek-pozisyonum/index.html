@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gelecek Pozisyonum</title>
+<meta name="description" content="Bir üniversite bölümünden mezun olanların birkaç yıl sonra nerede çalışıyor olabileceğini YÖK Atlas verileriyle tahmin eden Android uygulaması.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111312);--ink:light-dark(#1c1c1e,#f2f2f2);--sub:light-dark(#55555a,#a8a8ad);--line:light-dark(#e3e3e8,#2c2c2e);--brand:light-dark(#0b7a5c,#3ccb9a);--tint:light-dark(#eef7f3,#15261f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+main{max-width:680px;margin:0 auto;padding:clamp(28px,6vw,72px) max(5vw,20px) 64px}
+h1{font-size:clamp(32px,6vw,44px);line-height:1.08;font-weight:700;margin:0 0 8px;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:20px;line-height:1.3;font-weight:600;margin:36px 0 8px}
+p,li{margin:0 0 12px}
+ul{padding-inline-start:1.2em;margin:0 0 12px}
+.date{color:var(--sub);font-size:15px;margin-bottom:24px}
+.lang{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 28px}
+.lang a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:22px;color:var(--ink);text-decoration:none;font-size:15px}
+.lang a:hover,.lang a:focus-visible{border-color:var(--brand);color:var(--brand)}
+a{color:var(--brand)}
+a:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.sum{background:var(--tint);border-inline-start:3px solid var(--brand);padding:16px 20px;border-radius:0 10px 10px 0;margin:0 0 8px}
+.sum p{margin:0}
+.home{margin-top:56px;font-size:15px}
+hr{border:0;border-top:1px solid var(--line);margin:64px 0 48px}
+.app{display:flex;gap:20px;align-items:center;margin:0 0 28px}
+.app img{width:88px;height:88px;border-radius:20px;flex:none}
+.app h1{margin:0}
+.links{list-style:none;padding:0;margin:28px 0 0;border-top:1px solid var(--line)}
+.links li{margin:0;border-bottom:1px solid var(--line)}
+.links a{display:flex;align-items:center;min-height:52px;text-decoration:none;font-weight:600}
+.note{color:var(--sub);font-size:15px;margin-top:40px}
+</style>
+</head>
+<body>
+<main>
+  <div class="app">
+    <img src="icon.png" alt="">
+    <h1>Gelecek Pozisyonum</h1>
+  </div>
+  <p>Türkiye'deki bir üniversite bölümünden mezun olanların birkaç yıl sonra nerede çalışıyor olabileceğini tahmin eden Android uygulaması. Tahminler YÖK Atlas'ın mezun verilerine dayanır.</p>
+  <p>Yaşını ve okul durumunu gir, üniversiteni ve bölümünü seç; mezunların ne kadarının çalıştığını, hangi işlerde olduğunu ve aşağı yukarı ne kazandığını gör.</p>
+  <ul class="links">
+    <li><a href="privacy.html">Gizlilik politikası</a></li>
+    <li><a href="privacy.html#en" lang="en">Privacy policy (English)</a></li>
+  </ul>
+  <p class="note">Resmî bir YÖK ya da ÖSYM uygulaması değildir.</p>
+</main>
+</body>
+</html>
