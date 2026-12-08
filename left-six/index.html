@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Left Six — two-phone rally game</title>
+<meta name="description" content="Left Six is a rally game for two phones: one of you drives, the other reads the road. Free on Android.">
+<link rel="icon" href="img/icon.png">
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Barlow:wght@400;500&display=swap");
+:root{--ink:#12161b;--ink2:#1b2129;--cream:#f3ebdd;--soft:#a9b0b8;--amber:#f5a800}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ink);color:var(--cream);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px;text-decoration-color:var(--amber);text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.hero{position:relative;aspect-ratio:1024/500;max-height:78vh;width:100%;background:url(img/hero.webp) center/cover}
+.hero::after{content:"";position:absolute;inset:auto 0 0;height:40%;background:linear-gradient(transparent,var(--ink))}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,18px)}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.lead{font:600 clamp(30px,4.6vw,52px)/1.05 "Barlow Condensed",sans-serif;margin:8px 0 10px;text-wrap:balance}
+.sub{color:var(--soft);max-width:62ch;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--amber);color:var(--ink);font:600 21px "Barlow Condensed",sans-serif;text-decoration:none;clip-path:polygon(0 0,100% 0,94% 100%,0 100%);padding-right:30px}
+.btn.ghost{background:var(--ink2);color:var(--cream)}
+.note{color:var(--soft);font-size:14px;margin:0}
+h2{font:600 32px/1.1 "Barlow Condensed",sans-serif;margin:64px 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.grid img{width:100%;height:auto;display:block;border-radius:4px;background:var(--ink2)}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:22px 32px}
+.feat h3{font:600 23px/1.2 "Barlow Condensed",sans-serif;margin:0 0 4px;color:var(--amber)}
+.feat p{margin:0;color:var(--cream)}
+.tr{border-top:1px solid #2a3038;margin-top:64px}
+footer{margin:72px 0 0;padding:28px 0 40px;border-top:1px solid #2a3038;color:var(--soft);font-size:15px;display:flex;flex-wrap:wrap;gap:8px 24px}
+footer a{min-height:44px;display:inline-flex;align-items:center}
+</style>
+</head>
+<body>
+<div class="hero" role="img" aria-label="Left Six logo over a rally car on a gravel road"></div>
+<main class="wrap">
+<h1>Left Six</h1>
+<p class="lead">Two phones, one rally car. You drive, your friend calls the corners.</p>
+<p class="sub">The driver can't see far down the road; the co-driver's tablet shows all of it. Call the corners in time and the car flies. Call them late and it ends up in a hedge.</p>
+<div class="cta">
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.pacenote.rally">Get it on Google Play</a>
+<a class="btn ghost" href="privacy.html">Privacy policy</a>
+</div>
+<p class="note">Free on Android, with ads. Ads never appear during a race.</p>
+
+<h2>In the car</h2>
+<div class="grid">
+<img src="img/shot-en-1.webp" width="960" height="540" alt="Main menu with a red rally car at dusk" loading="lazy">
+<img src="img/shot-en-2.webp" width="960" height="540" alt="Driver's cockpit view on a farm road" loading="lazy">
+<img src="img/shot-en-3.webp" width="960" height="540" alt="Co-driver's tablet with pace notes" loading="lazy">
+<img src="img/shot-en-4.webp" width="960" height="540" alt="Passenger seat holding the tablet" loading="lazy">
+<img src="img/shot-en-5.webp" width="960" height="540" alt="Blue rally car on a gravel stage" loading="lazy">
+<img src="img/shot-en-6.webp" width="960" height="540" alt="Rally car at night through a village" loading="lazy">
+</div>
+
+<h2>What's in it</h2>
+<div class="feat">
+<div><h3>Drive</h3><p>Cockpit view, steering buttons, gas, brake and handbrake. Hits crack the windscreen.</p></div>
+<div><h3>Read the road</h3><p>The co-driver holds the tablet, calls the notes and works the wipers, door and horn.</p></div>
+<div><h3>Nine stages</h3><p>Farm lanes to a frozen lake shore, with difficulty ratings and a Wild Card road that is new every time.</p></div>
+<div><h3>Any weather</h3><p>Day, dusk or night. Clear, rain, fog or snow, each with its own grip.</p></div>
+<div><h3>Three cars</h3><p>Balanced Kestrel, sliding Stoat and steady four-wheel-drive Ox.</p></div>
+<div><h3>Online or alone</h3><p>Invite a friend with a five-letter code and voice chat, or let the computer co-driver call the notes.</p></div>
+</div>
+
+<section class="tr" lang="tr">
+<h2>Türkçe</h2>
+<p class="sub" style="color:var(--cream)">Left Six iki telefonla oynanan bir ralli oyunu. Biri sürüyor, diğeri sağ koltukta elindeki tabletten yolu okuyor. Virajları zamanında söylersen araba uçar, geç kalırsan çalılıkta biter. Dokuz etap, üç araba, her hava ve saat; online oda koduyla arkadaşını çağır ya da bilgisayar yardımcı pilotla tek başına oyna.</p>
+<p class="note" style="margin-top:12px">Android'de ücretsiz, reklam içerir. Yarış sırasında asla reklam çıkmaz.</p>
+</section>
+
+<footer>
+<span>Left Six</span>
+<a href="privacy.html">Privacy policy / Gizlilik politikası</a>
+<a href="terms.html">Terms of service / Hizmet şartları</a>
+</footer>
+</main>
+</body>
+</html>
